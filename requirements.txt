@@ -1,7 +1,4 @@
-re
 wordcloud
-collections
-emojis
 streamlit
 matplotlib
 seaborn
